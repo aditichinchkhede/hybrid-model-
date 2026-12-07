@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/76a4f667-f04f-4798-a444-8b8f7c3828c1" />
 Horse vs Human Image Classification using a Hybrid ML Approach
 
 📌 Project Overview
